@@ -2,7 +2,7 @@ import express from "express"
 
 const app =express();
 
-const Port = 8000;
+const Port =  process.env.PORT || 8000 ;
 
 app.get("/", async (req, res)=>{
     res.status(200).json({
