@@ -1,0 +1,12 @@
+### auth- Health point Check
+GET http://localhost:7000/auth/health
+
+### auth Register User 
+POST http://localhost:7000/auth/signup
+Content-Type: application/json
+
+{
+    "name": "ali",
+    "email": "ali@gmail.com",
+    "password": "Test123456"
+}

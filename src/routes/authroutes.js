@@ -1,8 +1,9 @@
 import express from "express";
+import { signup} from "../controller/auth.controllers/signup.controller.js";
 
 const router = express.Router();
 
-router.get("/health ", async (req , res)=>{
+router.get("/health", async (req , res)=>{
     try{
         console.log("Auth Health Check");
         res.status(201).json({
@@ -20,5 +21,7 @@ router.get("/health ", async (req , res)=>{
         })
     }
 })
+
+router.post("/signup", signup);
 
 export default router;
