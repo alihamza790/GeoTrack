@@ -12,8 +12,8 @@ export const login = async( rea ,res)=>{
                 message:"Invaild Data Formate"
             })
         }
-        const {name, email , passwprd}=Result.data();
-        
+        const {name, email , password}=Result.data();
+
 
     }catch(error){
         console.log("Login Controller Error");
